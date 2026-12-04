@@ -239,3 +239,8 @@ button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px s
 .band-actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px; }
 .flag-temple { display: flex; align-items: center; gap: 10px; }
 button:disabled { opacity: 0.4; cursor: not-allowed; }
+.flag-code { flex-shrink: 0; min-width: 0; border: 1px solid #555575; border-radius: 8px; background: #0d0d1a; }
+.flag-code summary { padding: 12px; color: #c7d4ff; cursor: pointer; font-weight: 600; }
+.flag-code > p { padding: 0 12px 12px; }
+.flag-code pre { max-height: 400px; overflow: auto; padding: 14px; border-top: 1px solid #3a3a5e; color: #b9e4f7; font: 12px/1.6 ui-monospace, monospace; tab-size: 2; user-select: text; }
+.flag-code summary:focus-visible, .flag-code pre:focus-visible { outline: 2px solid #a7bcff; outline-offset: 2px; }
